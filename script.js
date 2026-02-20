@@ -185,11 +185,11 @@
       var normalizedLinkPath =
         linkPath === '' || linkPath === '/' || linkPath === '/index.html'
           ? '/'
-          : linkPath.replace(//$/, '');
+          : linkPath.replace(/\/$/, '');
       var normalizedPathname =
         pathname === '/' || pathname === '/index.html'
           ? '/'
-          : pathname.replace(//$/, '');
+          : pathname.replace(/\/$/, '');
 
       if (isHomePage && (normalizedLinkPath === '/' || normalizedLinkPath === '')) {
         link.setAttribute('aria-current', 'page');

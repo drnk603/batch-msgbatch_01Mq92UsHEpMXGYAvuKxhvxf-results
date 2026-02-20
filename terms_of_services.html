@@ -1,4 +1,77 @@
 <!DOCTYPE html><html lang="nl"><head>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://domain.com/#org",
+      "name": "domain",
+      "url": "https://domain.com",
+      "email": "hello@domain.com",
+      "telephone": "+31 20 7848248",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "World Trade Center Amsterdam, Strawinskylaan 77, Floor 5, Office 518, 1077 XX Amsterdam"
+      },
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "customer support",
+        "email": "hello@domain.com",
+        "telephone": "+31 20 7848248"
+      }
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://domain.com/#website",
+      "url": "https://domain.com",
+      "name": "domain",
+      "publisher": {
+        "@id": "https://domain.com/#org"
+      }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://domain.com/terms_of_services.html#webpage",
+      "url": "https://domain.com/terms_of_services.html",
+      "name": "Gebruiksvoorwaarden | domain",
+      "isPartOf": {
+        "@id": "https://domain.com/#website"
+      },
+      "about": {
+        "@id": "https://domain.com/#org"
+      },
+      "inLanguage": "nl",
+      "description": "Lees de gebruiksvoorwaarden van domain. Ontdek welke regels gelden voor het gebruik van onze diensten, aansprakelijkheid en uw rechten.",
+      "mainEntity": {
+        "@type": "Service",
+        "name": "Gebruiksvoorwaarden | domain",
+        "provider": {
+          "@id": "https://domain.com/#org"
+        }
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://domain.com/terms_of_services.html#breadcrumbs",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://domain.com"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Terms Of Services.Html",
+          "item": "https://domain.com/terms_of_services.html"
+        }
+      ]
+    }
+  ]
+}
+</script>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Gebruiksvoorwaarden | domain</title>
@@ -13,36 +86,37 @@
   <link rel="stylesheet" href="style.css">
   <link rel="icon" type="image/png" href="/favicon.png">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
- </head>
+   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+  <link rel="stylesheet" href="https://unpkg.com/aos@2.3.4/dist/aos.css">
+<link rel="stylesheet" href="./header-footer.css">
+<link rel="stylesheet" href="./consent.css">
+<script src="./consent.js"></script>
+</head>
  <body>
-  <header class="navbar navbar-expand-md sticky-top bg-white border-bottom l-header" role="banner">
-   <div class="container">
-    <a class="navbar-brand c-logo" href="/" aria-label="AutoRijder NL – Terug naar de startpagina"> 
-     <svg class="c-logo__svg" viewBox="0 0 160 40" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="AutoRijder NL logo" width="160" height="40">
-      <rect width="40" height="40" rx="8" fill="#2D5016"></rect> <path d="M8 28L14 14L20 24L24 18L30 28H8Z" fill="#C8A96E" stroke="#C8A96E" stroke-width="1"></path> <circle cx="20" cy="11" r="4" fill="#F5F0E8"></circle> <text x="48" y="26" font-family="Georgia, serif" font-size="16" font-weight="700" fill="#2D5016" letter-spacing="0.5">AutoRijder</text> <text x="48" y="38" font-family="Georgia, serif" font-size="10" fill="#C8A96E" letter-spacing="2">NL</text>
-     </svg> 
-    </a>
-    <button class="navbar-toggler c-nav__toggle border-0" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavMenu" aria-controls="mainNavMenu" aria-expanded="false" aria-label="Navigatiemenu openen">
-     <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-      <rect y="4" width="24" height="2.5" rx="1.25" fill="#2D5016"></rect> <rect y="11" width="24" height="2.5" rx="1.25" fill="#2D5016"></rect> <rect y="18" width="24" height="2.5" rx="1.25" fill="#2D5016"></rect>
-     </svg>
-    </button>
-    <div class="collapse navbar-collapse" id="mainNavMenu">
-     <nav class="c-nav ms-auto" role="navigation" aria-label="Hoofdnavigatie">
-      <ul class="navbar-nav align-items-md-center gap-md-1">
-       <li class="nav-item"><a class="nav-link is-active" href="/" aria-current="page">Home</a></li>
-       <li class="nav-item"><a class="nav-link" href="about.html">Over ons</a></li>
-       <li class="nav-item"><a class="nav-link" href="services.html">Diensten</a></li>
-       <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+<header class="dr-header" data-dr-variant="v1">
+  <div class="dr-header-inner">
+    <a class="dr-logo" href="./index.html" aria-label="domain">domain</a>
+
+    <nav class="dr-nav" aria-label="Primary navigation">
+      <ul class="dr-nav-list">
+        <li class="dr-nav-item"><a class="dr-nav-link" href="./index.html">Home</a></li><li class="dr-nav-item"><a class="dr-nav-link" href="./about.html">About</a></li><li class="dr-nav-item"><a class="dr-nav-link" href="./contact.html">Contact</a></li><li class="dr-nav-item"><a class="dr-nav-link" href="./services.html">Services</a></li>
       </ul>
-     </nav>
-     <a href="contact.html" class="btn c-button c-button--primary ms-md-3 mt-2 mt-md-0">Afspraak maken</a>
-    </div>
-   </div>
-  </header>
+    </nav>
+
+    <button class="dr-burger" type="button" aria-label="Toggle menu" aria-expanded="false" aria-controls="dr-mobile-menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+<nav class="dr-mobile-menu" id="dr-mobile-menu" aria-label="Mobile navigation">
+  <ul class="dr-mobile-nav-list">
+    <li class="dr-nav-item"><a class="dr-nav-link" href="./index.html">Home</a></li><li class="dr-nav-item"><a class="dr-nav-link" href="./about.html">About</a></li><li class="dr-nav-item"><a class="dr-nav-link" href="./contact.html">Contact</a></li><li class="dr-nav-item"><a class="dr-nav-link" href="./services.html">Services</a></li>
+  </ul>
+</nav>
+
   <main id="main-content" role="main">
    <section class="l-section py-4 py-md-5 c-policy-hero" aria-labelledby="tos-heading">
-    <div class="container l-container">
+    <div class="container container">
      <nav aria-label="Breadcrumb" class="mb-3">
       <ol class="breadcrumb">
        <li class="breadcrumb-item"><a href="index.html">Home</a></li>
@@ -59,7 +133,7 @@
     </div>
    </section>
    <section class="l-section py-4 py-md-5" aria-label="Inhoud gebruiksvoorwaarden">
-    <div class="container l-container">
+    <div class="container container">
      <div class="row justify-content-center">
       <div class="col-12 col-lg-10">
        <div class="c-policy-toc card mb-5" data-aos="fade-up" role="navigation" aria-label="Inhoudsopgave">
@@ -102,7 +176,7 @@
           <li><strong>Veiligheid:</strong> U bent verantwoordelijk voor het geheimhouden van uw inloggegevens en alle activiteiten die plaatsvinden via uw account.</li>
           <li><strong>Eén account per persoon:</strong> Het aanmaken van meerdere accounts is niet toegestaan.</li>
           <li><strong>Niet overdraagbaar:</strong> Uw account is persoonlijk en mag niet worden overgedragen aan derden.</li>
-          <li><strong>Meldingsplicht:</strong> Bij vermoeden van ongeautoriseerd gebruik van uw account, dient u dit onmiddellijk te melden via <a href="mailto:info@domain.com" class="c-link">info@domain.com</a>.</li>
+          <li><strong>Meldingsplicht:</strong> Bij vermoeden van ongeautoriseerd gebruik van uw account, dient u dit onmiddellijk te melden via <a href="mailto:hello@domain.com" class="c-link">hello@domain.com</a>.</li>
          </ul>
          <p>domain behoudt zich het recht voor om accountregistraties te weigeren of accounts te verwijderen naar eigen inzicht, zonder opgave van redenen.</p>
         </section>
@@ -115,7 +189,7 @@
          <h3 class="c-policy-section__subtitle">3.3 Prijswijzigingen</h3>
          <p>Wij behouden ons het recht voor om onze tarieven te wijzigen. Prijswijzigingen worden ten minste 30 dagen van tevoren per e-mail aangekondigd. Als u het niet eens bent met de nieuwe prijzen, kunt u uw abonnement opzeggen vóór de ingangsdatum van de wijziging.</p>
          <h3 class="c-policy-section__subtitle">3.4 Terugbetalingsbeleid</h3>
-         <p>In overeenstemming met de Europese consumentenwetgeving heeft u als particulier recht op herroeping binnen 14 dagen na aankoop van een digitale dienst, mits u het gebruik ervan nog niet heeft gestart. Eenmaal gestart gebruik van digitale diensten valt buiten het herroepingsrecht. Verzoeken voor terugbetaling kunnen worden ingediend via <a href="mailto:info@domain.com" class="c-link">info@domain.com</a>.</p>
+         <p>In overeenstemming met de Europese consumentenwetgeving heeft u als particulier recht op herroeping binnen 14 dagen na aankoop van een digitale dienst, mits u het gebruik ervan nog niet heeft gestart. Eenmaal gestart gebruik van digitale diensten valt buiten het herroepingsrecht. Verzoeken voor terugbetaling kunnen worden ingediend via <a href="mailto:hello@domain.com" class="c-link">hello@domain.com</a>.</p>
         </section>
         <section id="tos-conduct" class="c-policy-section" aria-labelledby="tos-conduct-heading" style="scroll-margin-top: var(--header-h, 64px)">
          <h2 id="tos-conduct-heading" class="c-policy-section__title">4. Gedragsregels en verboden gebruik</h2>
@@ -154,7 +228,7 @@
           <li>Activiteiten die andere gebruikers of het platform schaden;</li>
           <li>Een verzoek daartoe van bevoegde autoriteiten.</li>
          </ul>
-         <p>In geval van schorsing of blokkering ontvangt u hierover een melding per e-mail op het bij ons bekende e-mailadres, tenzij wettelijke verplichtingen of fraudeonderzoek dit verhinderen. U kunt bezwaar maken door contact op te nemen via <a href="mailto:info@domain.com" class="c-link">info@domain.com</a>.</p>
+         <p>In geval van schorsing of blokkering ontvangt u hierover een melding per e-mail op het bij ons bekende e-mailadres, tenzij wettelijke verplichtingen of fraudeonderzoek dit verhinderen. U kunt bezwaar maken door contact op te nemen via <a href="mailto:hello@domain.com" class="c-link">hello@domain.com</a>.</p>
         </section>
         <section id="tos-termination" class="c-policy-section" aria-labelledby="tos-termination-heading" style="scroll-margin-top: var(--header-h, 64px)">
          <h2 id="tos-termination-heading" class="c-policy-section__title">7. Beëindiging van de dienst</h2>
@@ -203,19 +277,19 @@
              <svg class="c-policy-contact__icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
               <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path> <circle cx="12" cy="10" r="3"></circle>
              </svg>
-             <address class="c-policy-contact__address">{address}</address>
+             <address class="c-policy-contact__address">World Trade Center Amsterdam, Strawinskylaan 77, Floor 5, Office 518, 1077 XX Amsterdam</address>
             </li>
             <li class="c-policy-contact__item">
              <svg class="c-policy-contact__icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
               <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.6 1.18h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.77a16 16 0 0 0 5.55 5.55l.86-.86a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7a2 2 0 0 1 1.72 2.01z"></path>
              </svg>
-             <a href="tel:{telephone}" class="c-link">{telephone}</a>
+             <a href="tel:+31 20 7848248" class="c-link">+31 20 7848248</a>
             </li>
             <li class="c-policy-contact__item">
              <svg class="c-policy-contact__icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
               <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path> <polyline points="22,6 12,13 2,6"></polyline>
              </svg>
-             <a href="mailto:info@domain.com" class="c-link">info@domain.com</a>
+             <a href="mailto:hello@domain.com" class="c-link">hello@domain.com</a>
             </li>
            </ul>
           </div>
@@ -231,80 +305,73 @@
     </div>
    </section>
   </main>
-  <footer class="l-footer" role="contentinfo">
-   <div class="l-footer__main">
-    <div class="container">
-     <div class="row g-5">
-      <div class="col-12 col-md-4">
-       <a href="/" class="c-logo d-inline-block mb-3" aria-label="AutoRijder NL"> 
-        <svg class="c-logo__svg" viewBox="0 0 160 40" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="AutoRijder NL logo" width="160" height="40">
-         <rect width="40" height="40" rx="8" fill="#C8A96E"></rect> <path d="M8 28L14 14L20 24L24 18L30 28H8Z" fill="#2D5016" stroke="#2D5016" stroke-width="1"></path> <circle cx="20" cy="11" r="4" fill="#F5F0E8"></circle> <text x="48" y="26" font-family="Georgia, serif" font-size="16" font-weight="700" fill="#F5F0E8" letter-spacing="0.5">AutoRijder</text> <text x="48" y="38" font-family="Georgia, serif" font-size="10" fill="#C8A96E" letter-spacing="2">NL</text>
-        </svg> 
-       </a>
-       <p class="l-footer__desc">Uw betrouwbare autopartner in Nederland. Eerlijk advies, vakkundig werk en een glimlach erbij.</p>
-       <address class="l-footer__contact">
-        <p>{address}</p>
-        <p><a href="tel:{telephone}" class="l-footer__contact-link">{telephone}</a></p>
-        <p><a href="mailto:info@domain.com" class="l-footer__contact-link">info@domain.com</a></p>
-       </address>
+  <footer class="dr-footer" aria-label="Website footer">
+  <div class="dr-footer-inner">
+    <div class="dr-footer-top">
+      <div class="dr-footer-brand">
+        <div class="dr-footer-logo" aria-label="domain">
+          <span class="dr-footer-logo-text">domain</span>
+        </div>
+        <p class="dr-footer-tagline">Betrouwbare rijervaringen, zorgvuldig begeleid.</p>
       </div>
-      <div class="col-6 col-md-2">
-       <h4 class="l-footer__heading">Navigatie</h4>
-       <nav aria-label="Footer navigatie">
-        <ul class="list-unstyled l-footer__nav">
-         <li><a href="/" class="l-footer__link">Home</a></li>
-         <li><a href="about.html" class="l-footer__link">Over ons</a></li>
-         <li><a href="services.html" class="l-footer__link">Diensten</a></li>
-         <li><a href="contact.html" class="l-footer__link">Contact</a></li>
+      <nav class="dr-footer-nav" aria-label="Hoofdnavigatie">
+        <h2 class="dr-footer-heading">Navigatie</h2>
+        <ul class="dr-footer-nav-list">
+          <li class="dr-footer-nav-item"><a href="./index.html" class="dr-footer-link">Home</a></li>
+          <li class="dr-footer-nav-item"><a href="./about.html" class="dr-footer-link">About</a></li>
+          <li class="dr-footer-nav-item"><a href="./contact.html" class="dr-footer-link">Contact</a></li>
+          <li class="dr-footer-nav-item"><a href="./services.html" class="dr-footer-link">Services</a></li>
         </ul>
-       </nav>
-      </div>
-      <div class="col-6 col-md-3">
-       <h4 class="l-footer__heading">Juridisch</h4>
-       <nav aria-label="Juridische links">
-        <ul class="list-unstyled l-footer__nav">
-         <li><a href="privacy.html" class="l-footer__link">Privacyverklaring</a></li>
-         <li><a href="terms_and_conditions.html" class="l-footer__link">Algemene voorwaarden</a></li>
-         <li><a href="terms_of_services.html" class="l-footer__link">Servicevoorwaarden</a></li>
-         <li><a href="cookie_policy.html" class="l-footer__link">Cookiebeleid</a></li>
-         <li><a href="gdpr-rights.html" class="l-footer__link">AVG-rechten</a></li>
-         <li><a href="impressum.html" class="l-footer__link">Impressum</a></li>
+      </nav>
+      <nav class="dr-footer-legal" aria-label="Juridische informatie">
+        <h2 class="dr-footer-heading">Juridisch</h2>
+        <ul class="dr-footer-legal-list">
+          <li class="dr-footer-legal-item"><a href="./privacy.html" class="dr-footer-link">Privacy Policy</a></li>
+          <li class="dr-footer-legal-item"><a href="./terms_of_services.html" class="dr-footer-link">Terms of Service</a></li>
+          <li class="dr-footer-legal-item"><a href="./terms_and_conditions.html" class="dr-footer-link">Terms and Conditions</a></li>
+          <li class="dr-footer-legal-item"><a href="./cookie_policy.html" class="dr-footer-link">Cookie Policy</a></li>
+          <li class="dr-footer-legal-item"><a href="./gdpr-rights.html" class="dr-footer-link">GDPR Rights</a></li>
+          <li class="dr-footer-legal-item"><a href="./impressum.html" class="dr-footer-link">Impressum</a></li>
         </ul>
-       </nav>
-      </div>
-      <div class="col-12 col-md-3">
-       <h4 class="l-footer__heading">Openingstijden</h4>
-       <dl class="l-footer__hours">
-        <div class="l-footer__hours-row">
-         <dt>Maandag – Vrijdag</dt>
-         <dd>08:00 – 18:00</dd>
-        </div>
-        <div class="l-footer__hours-row">
-         <dt>Zaterdag</dt>
-         <dd>09:00 – 16:00</dd>
-        </div>
-        <div class="l-footer__hours-row">
-         <dt>Zondag</dt>
-         <dd>Gesloten</dd>
-        </div>
-       </dl>
-      </div>
-     </div>
+      </nav>
+      <section class="dr-footer-contact" aria-label="Contactgegevens">
+        <h2 class="dr-footer-heading">Contact</h2>
+        <ul class="dr-footer-contact-list">
+          <li class="dr-footer-contact-item">
+            <span class="dr-footer-contact-label">Adres</span>
+            <span class="dr-footer-contact-value">World Trade Center Amsterdam, Strawinskylaan 77, Floor 5, Office 518, 1077 XX Amsterdam</span>
+          </li>
+          <li class="dr-footer-contact-item">
+            <span class="dr-footer-contact-label">Telefoon</span>
+            <a href="tel:+31 20 7848248" class="dr-footer-link dr-footer-contact-value">+31 20 7848248</a>
+          </li>
+          <li class="dr-footer-contact-item">
+            <span class="dr-footer-contact-label">E-mail</span>
+            <a href="mailto:hello@domain.com" class="dr-footer-link dr-footer-contact-value">hello@domain.com</a>
+          </li>
+        </ul>
+      </section>
     </div>
-   </div>
-   <div class="l-footer__bottom">
-    <div class="container">
-     <div class="row align-items-center gy-2">
-      <div class="col-12 col-md-6">
-       <p class="l-footer__copy">© <span id="currentYear"></span> AutoRijder NL. Alle rechten voorbehouden.</p>
+    <div class="dr-footer-bottom">
+      <p class="dr-footer-disclaimer">De informatie op deze website wordt aangeboden door domain via het domein domain.com en is uitsluitend bedoeld voor algemene informatiedoeleinden. Hoewel domain ernaar streeft om alle inhoud actueel en correct te houden, wordt geen garantie gegeven voor volledigheid, juistheid of geschiktheid voor een bepaald doel.</p>
+      <div class="dr-footer-meta-row">
+        <p class="dr-footer-meta"><span class="dr-year"></span> © domain. All rights reserved.</p>
       </div>
-      <div class="col-12 col-md-6 text-md-end">
-       <p class="l-footer__legal">Geregistreerd in Nederland · KvK nr. 87654321</p>
-      </div>
-     </div>
     </div>
-   </div>
-  </footer>
-  <script src="script.js" defer=""></script>
+  </div>
+</footer>
+  
  
+  
+  
+
+<script src="script.js" defer=""></script>
+<script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+<script>
+if (typeof AOS !== "undefined" && !window.__AOS_INITIALIZED__) {
+  AOS.init({ once: true, duration: 700, easing: "ease-out-cubic" });
+  window.__AOS_INITIALIZED__ = true;
+}
+</script>
+<script src="./header-footer.js"></script>
 </body></html>

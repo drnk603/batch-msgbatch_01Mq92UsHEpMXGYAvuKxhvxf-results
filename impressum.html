@@ -1,4 +1,70 @@
 <!DOCTYPE html><html lang="nl"><head>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://domain.com/#org",
+      "name": "domain",
+      "url": "https://domain.com",
+      "email": "hello@domain.com",
+      "telephone": "+31 20 7848248",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "World Trade Center Amsterdam, Strawinskylaan 77, Floor 5, Office 518, 1077 XX Amsterdam"
+      },
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "customer support",
+        "email": "hello@domain.com",
+        "telephone": "+31 20 7848248"
+      }
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://domain.com/#website",
+      "url": "https://domain.com",
+      "name": "domain",
+      "publisher": {
+        "@id": "https://domain.com/#org"
+      }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://domain.com/impressum.html#webpage",
+      "url": "https://domain.com/impressum.html",
+      "name": "Impressum | domain",
+      "isPartOf": {
+        "@id": "https://domain.com/#website"
+      },
+      "about": {
+        "@id": "https://domain.com/#org"
+      },
+      "inLanguage": "nl",
+      "description": "Juridische informatie over domain. Bedrijfsregistratie, KvK-nummer, BTW-gegevens en contactinformatie."
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://domain.com/impressum.html#breadcrumbs",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://domain.com"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Impressum.Html",
+          "item": "https://domain.com/impressum.html"
+        }
+      ]
+    }
+  ]
+}
+</script>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Impressum | domain</title>
@@ -11,36 +77,37 @@
   <link rel="stylesheet" href="style.css">
   <link rel="icon" type="image/png" href="/favicon.png">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
- </head>
+   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+  <link rel="stylesheet" href="https://unpkg.com/aos@2.3.4/dist/aos.css">
+<link rel="stylesheet" href="./header-footer.css">
+<link rel="stylesheet" href="./consent.css">
+<script src="./consent.js"></script>
+</head>
  <body>
-  <header class="navbar navbar-expand-md sticky-top bg-white border-bottom l-header" role="banner">
-   <div class="container">
-    <a class="navbar-brand c-logo" href="/" aria-label="AutoRijder NL – Terug naar de startpagina"> 
-     <svg class="c-logo__svg" viewBox="0 0 160 40" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="AutoRijder NL logo" width="160" height="40">
-      <rect width="40" height="40" rx="8" fill="#2D5016"></rect> <path d="M8 28L14 14L20 24L24 18L30 28H8Z" fill="#C8A96E" stroke="#C8A96E" stroke-width="1"></path> <circle cx="20" cy="11" r="4" fill="#F5F0E8"></circle> <text x="48" y="26" font-family="Georgia, serif" font-size="16" font-weight="700" fill="#2D5016" letter-spacing="0.5">AutoRijder</text> <text x="48" y="38" font-family="Georgia, serif" font-size="10" fill="#C8A96E" letter-spacing="2">NL</text>
-     </svg> 
-    </a>
-    <button class="navbar-toggler c-nav__toggle border-0" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavMenu" aria-controls="mainNavMenu" aria-expanded="false" aria-label="Navigatiemenu openen">
-     <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-      <rect y="4" width="24" height="2.5" rx="1.25" fill="#2D5016"></rect> <rect y="11" width="24" height="2.5" rx="1.25" fill="#2D5016"></rect> <rect y="18" width="24" height="2.5" rx="1.25" fill="#2D5016"></rect>
-     </svg>
-    </button>
-    <div class="collapse navbar-collapse" id="mainNavMenu">
-     <nav class="c-nav ms-auto" role="navigation" aria-label="Hoofdnavigatie">
-      <ul class="navbar-nav align-items-md-center gap-md-1">
-       <li class="nav-item"><a class="nav-link is-active" href="/" aria-current="page">Home</a></li>
-       <li class="nav-item"><a class="nav-link" href="about.html">Over ons</a></li>
-       <li class="nav-item"><a class="nav-link" href="services.html">Diensten</a></li>
-       <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+<header class="dr-header" data-dr-variant="v1">
+  <div class="dr-header-inner">
+    <a class="dr-logo" href="./index.html" aria-label="domain">domain</a>
+
+    <nav class="dr-nav" aria-label="Primary navigation">
+      <ul class="dr-nav-list">
+        <li class="dr-nav-item"><a class="dr-nav-link" href="./index.html">Home</a></li><li class="dr-nav-item"><a class="dr-nav-link" href="./about.html">About</a></li><li class="dr-nav-item"><a class="dr-nav-link" href="./contact.html">Contact</a></li><li class="dr-nav-item"><a class="dr-nav-link" href="./services.html">Services</a></li>
       </ul>
-     </nav>
-     <a href="contact.html" class="btn c-button c-button--primary ms-md-3 mt-2 mt-md-0">Afspraak maken</a>
-    </div>
-   </div>
-  </header>
+    </nav>
+
+    <button class="dr-burger" type="button" aria-label="Toggle menu" aria-expanded="false" aria-controls="dr-mobile-menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+<nav class="dr-mobile-menu" id="dr-mobile-menu" aria-label="Mobile navigation">
+  <ul class="dr-mobile-nav-list">
+    <li class="dr-nav-item"><a class="dr-nav-link" href="./index.html">Home</a></li><li class="dr-nav-item"><a class="dr-nav-link" href="./about.html">About</a></li><li class="dr-nav-item"><a class="dr-nav-link" href="./contact.html">Contact</a></li><li class="dr-nav-item"><a class="dr-nav-link" href="./services.html">Services</a></li>
+  </ul>
+</nav>
+
   <main id="main-content" role="main">
    <section class="l-section py-4 py-md-5">
-    <div class="l-container">
+    <div class="container">
      <nav aria-label="breadcrumb">
       <ol class="breadcrumb">
        <li class="breadcrumb-item"><a href="index.html">Home</a></li>
@@ -91,7 +158,7 @@
         <dl class="impressum-dl">
          <div class="impressum-dl__row">
           <dt>Juridisch adres</dt>
-          <dd>{address}</dd>
+          <dd>World Trade Center Amsterdam, Strawinskylaan 77, Floor 5, Office 518, 1077 XX Amsterdam</dd>
          </div>
          <div class="impressum-dl__row">
           <dt>Land</dt>
@@ -170,18 +237,18 @@
          <div class="impressum-dl__row">
           <dt>E-mailadres</dt>
           <dd>
-           <a href="mailto:info@domain.com" class="impressum-link">info@domain.com</a>
+           <a href="mailto:hello@domain.com" class="impressum-link">hello@domain.com</a>
           </dd>
          </div>
          <div class="impressum-dl__row">
           <dt>Telefoonnummer</dt>
           <dd>
-           <a href="tel:{telephone}" class="impressum-link">{telephone}</a>
+           <a href="tel:+31 20 7848248" class="impressum-link">+31 20 7848248</a>
           </dd>
          </div>
          <div class="impressum-dl__row">
           <dt>Bezoekadres</dt>
-          <dd>{address}</dd>
+          <dd>World Trade Center Amsterdam, Strawinskylaan 77, Floor 5, Office 518, 1077 XX Amsterdam</dd>
          </div>
          <div class="impressum-dl__row">
           <dt>Openingstijden klantenservice</dt>
@@ -215,7 +282,7 @@
          <li>De Richtlijn inzake elektronische handel (2000/31/EG)</li>
          <li>De Wet op de omzetbelasting 1968 (BTW-wetgeving)</li>
         </ul>
-        <p class="impressum-text">Wij streven naar volledige transparantie in onze bedrijfsvoering en naleving van alle geldende nationale en Europese regelgeving. Voor vragen over onze juridische gegevens of de verwerking van uw persoonsgegevens kunt u contact met ons opnemen via <a href="mailto:info@domain.com" class="impressum-link">info@domain.com</a>.</p>
+        <p class="impressum-text">Wij streven naar volledige transparantie in onze bedrijfsvoering en naleving van alle geldende nationale en Europese regelgeving. Voor vragen over onze juridische gegevens of de verwerking van uw persoonsgegevens kunt u contact met ons opnemen via <a href="mailto:hello@domain.com" class="impressum-link">hello@domain.com</a>.</p>
        </div>
        <div class="impressum-card impressum-card--legal" data-aos="fade-up" data-aos-delay="500">
         <h2 class="impressum-section-title">
@@ -239,80 +306,73 @@
     </div>
    </section>
   </main>
-  <footer class="l-footer" role="contentinfo">
-   <div class="l-footer__main">
-    <div class="container">
-     <div class="row g-5">
-      <div class="col-12 col-md-4">
-       <a href="/" class="c-logo d-inline-block mb-3" aria-label="AutoRijder NL"> 
-        <svg class="c-logo__svg" viewBox="0 0 160 40" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="AutoRijder NL logo" width="160" height="40">
-         <rect width="40" height="40" rx="8" fill="#C8A96E"></rect> <path d="M8 28L14 14L20 24L24 18L30 28H8Z" fill="#2D5016" stroke="#2D5016" stroke-width="1"></path> <circle cx="20" cy="11" r="4" fill="#F5F0E8"></circle> <text x="48" y="26" font-family="Georgia, serif" font-size="16" font-weight="700" fill="#F5F0E8" letter-spacing="0.5">AutoRijder</text> <text x="48" y="38" font-family="Georgia, serif" font-size="10" fill="#C8A96E" letter-spacing="2">NL</text>
-        </svg> 
-       </a>
-       <p class="l-footer__desc">Uw betrouwbare autopartner in Nederland. Eerlijk advies, vakkundig werk en een glimlach erbij.</p>
-       <address class="l-footer__contact">
-        <p>{address}</p>
-        <p><a href="tel:{telephone}" class="l-footer__contact-link">{telephone}</a></p>
-        <p><a href="mailto:info@domain.com" class="l-footer__contact-link">info@domain.com</a></p>
-       </address>
+  <footer class="dr-footer" aria-label="Website footer">
+  <div class="dr-footer-inner">
+    <div class="dr-footer-top">
+      <div class="dr-footer-brand">
+        <div class="dr-footer-logo" aria-label="domain">
+          <span class="dr-footer-logo-text">domain</span>
+        </div>
+        <p class="dr-footer-tagline">Betrouwbare rijervaringen, zorgvuldig begeleid.</p>
       </div>
-      <div class="col-6 col-md-2">
-       <h4 class="l-footer__heading">Navigatie</h4>
-       <nav aria-label="Footer navigatie">
-        <ul class="list-unstyled l-footer__nav">
-         <li><a href="/" class="l-footer__link">Home</a></li>
-         <li><a href="about.html" class="l-footer__link">Over ons</a></li>
-         <li><a href="services.html" class="l-footer__link">Diensten</a></li>
-         <li><a href="contact.html" class="l-footer__link">Contact</a></li>
+      <nav class="dr-footer-nav" aria-label="Hoofdnavigatie">
+        <h2 class="dr-footer-heading">Navigatie</h2>
+        <ul class="dr-footer-nav-list">
+          <li class="dr-footer-nav-item"><a href="./index.html" class="dr-footer-link">Home</a></li>
+          <li class="dr-footer-nav-item"><a href="./about.html" class="dr-footer-link">About</a></li>
+          <li class="dr-footer-nav-item"><a href="./contact.html" class="dr-footer-link">Contact</a></li>
+          <li class="dr-footer-nav-item"><a href="./services.html" class="dr-footer-link">Services</a></li>
         </ul>
-       </nav>
-      </div>
-      <div class="col-6 col-md-3">
-       <h4 class="l-footer__heading">Juridisch</h4>
-       <nav aria-label="Juridische links">
-        <ul class="list-unstyled l-footer__nav">
-         <li><a href="privacy.html" class="l-footer__link">Privacyverklaring</a></li>
-         <li><a href="terms_and_conditions.html" class="l-footer__link">Algemene voorwaarden</a></li>
-         <li><a href="terms_of_services.html" class="l-footer__link">Servicevoorwaarden</a></li>
-         <li><a href="cookie_policy.html" class="l-footer__link">Cookiebeleid</a></li>
-         <li><a href="gdpr-rights.html" class="l-footer__link">AVG-rechten</a></li>
-         <li><a href="impressum.html" class="l-footer__link">Impressum</a></li>
+      </nav>
+      <nav class="dr-footer-legal" aria-label="Juridische informatie">
+        <h2 class="dr-footer-heading">Juridisch</h2>
+        <ul class="dr-footer-legal-list">
+          <li class="dr-footer-legal-item"><a href="./privacy.html" class="dr-footer-link">Privacy Policy</a></li>
+          <li class="dr-footer-legal-item"><a href="./terms_of_services.html" class="dr-footer-link">Terms of Service</a></li>
+          <li class="dr-footer-legal-item"><a href="./terms_and_conditions.html" class="dr-footer-link">Terms and Conditions</a></li>
+          <li class="dr-footer-legal-item"><a href="./cookie_policy.html" class="dr-footer-link">Cookie Policy</a></li>
+          <li class="dr-footer-legal-item"><a href="./gdpr-rights.html" class="dr-footer-link">GDPR Rights</a></li>
+          <li class="dr-footer-legal-item"><a href="./impressum.html" class="dr-footer-link">Impressum</a></li>
         </ul>
-       </nav>
-      </div>
-      <div class="col-12 col-md-3">
-       <h4 class="l-footer__heading">Openingstijden</h4>
-       <dl class="l-footer__hours">
-        <div class="l-footer__hours-row">
-         <dt>Maandag – Vrijdag</dt>
-         <dd>08:00 – 18:00</dd>
-        </div>
-        <div class="l-footer__hours-row">
-         <dt>Zaterdag</dt>
-         <dd>09:00 – 16:00</dd>
-        </div>
-        <div class="l-footer__hours-row">
-         <dt>Zondag</dt>
-         <dd>Gesloten</dd>
-        </div>
-       </dl>
-      </div>
-     </div>
+      </nav>
+      <section class="dr-footer-contact" aria-label="Contactgegevens">
+        <h2 class="dr-footer-heading">Contact</h2>
+        <ul class="dr-footer-contact-list">
+          <li class="dr-footer-contact-item">
+            <span class="dr-footer-contact-label">Adres</span>
+            <span class="dr-footer-contact-value">World Trade Center Amsterdam, Strawinskylaan 77, Floor 5, Office 518, 1077 XX Amsterdam</span>
+          </li>
+          <li class="dr-footer-contact-item">
+            <span class="dr-footer-contact-label">Telefoon</span>
+            <a href="tel:+31 20 7848248" class="dr-footer-link dr-footer-contact-value">+31 20 7848248</a>
+          </li>
+          <li class="dr-footer-contact-item">
+            <span class="dr-footer-contact-label">E-mail</span>
+            <a href="mailto:hello@domain.com" class="dr-footer-link dr-footer-contact-value">hello@domain.com</a>
+          </li>
+        </ul>
+      </section>
     </div>
-   </div>
-   <div class="l-footer__bottom">
-    <div class="container">
-     <div class="row align-items-center gy-2">
-      <div class="col-12 col-md-6">
-       <p class="l-footer__copy">© <span id="currentYear"></span> AutoRijder NL. Alle rechten voorbehouden.</p>
+    <div class="dr-footer-bottom">
+      <p class="dr-footer-disclaimer">De informatie op deze website wordt aangeboden door domain via het domein domain.com en is uitsluitend bedoeld voor algemene informatiedoeleinden. Hoewel domain ernaar streeft om alle inhoud actueel en correct te houden, wordt geen garantie gegeven voor volledigheid, juistheid of geschiktheid voor een bepaald doel.</p>
+      <div class="dr-footer-meta-row">
+        <p class="dr-footer-meta"><span class="dr-year"></span> © domain. All rights reserved.</p>
       </div>
-      <div class="col-12 col-md-6 text-md-end">
-       <p class="l-footer__legal">Geregistreerd in Nederland · KvK nr. 87654321</p>
-      </div>
-     </div>
     </div>
-   </div>
-  </footer>
-  <script src="script.js" defer=""></script>
+  </div>
+</footer>
+  
  
+  
+  
+
+<script src="script.js" defer=""></script>
+<script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+<script>
+if (typeof AOS !== "undefined" && !window.__AOS_INITIALIZED__) {
+  AOS.init({ once: true, duration: 700, easing: "ease-out-cubic" });
+  window.__AOS_INITIALIZED__ = true;
+}
+</script>
+<script src="./header-footer.js"></script>
 </body></html>
